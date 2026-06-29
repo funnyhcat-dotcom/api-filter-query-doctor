@@ -1,0 +1,49 @@
+{
+  "name": "api-filter-query-doctor",
+  "version": "0.1.0",
+  "description": "Audit API filter/query docs for syntax, operators, fields, encoding, examples, errors, performance, injection safety, and SDK builders.",
+  "type": "module",
+  "bin": {
+    "api-filter-query-doctor": "bin/api-filter-query-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-filter-query-doctor.js examples/good.md --min-score 90 && node bin/api-filter-query-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "filtering",
+    "query",
+    "documentation",
+    "cli",
+    "security",
+    "developer-tools"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-filter-query-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-filter-query-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-filter-query-doctor#readme",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./src/index.js"
+  }
+}
